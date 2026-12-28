@@ -26,18 +26,6 @@ Education
 * Bachelor’s diploma in Humanities, University School for Advanced Studies IUSS (2017–2021), cum laude
 * BA in Humanities, Linguistics track, University of Pavia (2017–2020), cum laude
 
-Publications
-======
-<ul>{% for post in site.publications reversed %}
-  {% include archive-single-cv.html %}
-{% endfor %}</ul>
-
-Talks
-======
-<ul>{% for post in site.talks reversed %}
-  {% include archive-single-talk-cv.html %}
-{% endfor %}</ul>
-
 Teaching
 ======
 * A.Y. 2024/2025: Distributional semantics methods in experimental pragmatics and neuropragmatics
@@ -61,10 +49,3 @@ Service
 * Conference reviewer: Computational Psycholinguistics Meeting, RaAM, Workshop on Cognitive Modeling and Computational Linguistics
 * Organizer: RaAM Specialised Seminar 2026, *Metaphors in Vitro: from Texts to Brains*
 * Organizer: *From Large Language Models to Large Language Metaphors: New Trends in Computational Approaches to Metaphorical Expressions*
-
-Technical skills
-======
-* Programming: Python (intermediate; NLP, ML, data visualisation), R (intermediate; lme4, data visualisation, Shiny), MATLAB (basic; EEG analysis), Praat (basic)
-* Experiment design: Experiment Builder, Data Viewer, PsychoPy, LimeSurvey, Presentation
-* Lab skills: behavioural testing (children and adults), EEG and tDCS setup (basic)
-* Tools: Microsoft Office, LaTeX
